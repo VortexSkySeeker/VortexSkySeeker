@@ -43,7 +43,7 @@
 </p>
 
 <p align="center">
-  <img src="./8bc604ce3b7e15cc8f106d912db09fdf.jpg"
-       alt="White pixel-art Lamborghini on a black background"
-       width="320" />
+  <img src="./pacman-calendar.svg"
+       alt="Pac-Man and two ghosts on my GitHub contribution calendar"
+       width="880" />
 </p>
